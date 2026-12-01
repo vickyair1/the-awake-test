@@ -1,0 +1,1 @@
+It's midnight, the build is red, and the only test still passing is the one that checks whether I'm awake.
